@@ -1,5 +1,18 @@
 ## Hi there 👋
 
+- 🔭 **I’m currently working on** ...  
+  Building a full-stack task management app with React, Node.js, and PostgreSQL.
+
+- 🌱 **I’m currently learning** ...  
+  Advanced system design, microservices architecture, and Kubernetes.
+
+- 👯 **I’m looking to collaborate on** ...  
+  Open-source projects related to developer tools, APIs, or productivity apps.
+
+- 🤔 **I’m looking for help with** ...  
+  Optimizing database queries and improving CI/CD pipelines.
+
+
 <!--
 **Dansonjr/Dansonjr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
